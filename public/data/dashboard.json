@@ -1,8 +1,8 @@
 {
   "version": 3,
   "hotelName": "Reddington Chalets",
-  "publishedAt": "2026-12-14T18:30:57.703Z",
-  "executiveSummary": "The 445 distinct scanned forms contain 213 positive, 211 mixed, 19 negative and 1 neutral assessments; one earlier cropped form remains unclear. The latest supplied batch, 7–13 December, adds 36 forms: 15 positive, 20 mixed and 1 negative; no repeated or blank forms were found. No new pest or safety reports appear in this batch. The most notable new reports are Wi-Fi or internet problems on four forms, one stopping a guest from scanning the menu, food delays and slow order-taking, flavour, freshness and choice complaints, road condition and online directions, and a report of inattentive car-park staff and no help with luggage. Many guests praise the serenity of the setting, the service and the food. Service speed (46 forms), food variety (34), the access road (28) and Wi-Fi (14) remain leading recurring concerns. Eight earlier forms report pests and two earlier forms raise room-lock security issues; those checks remain priorities. Figures come from scans only. All 18 new pages were reviewed; 11 unclear answers on 8 forms are excluded. One new form is dated a day before the batch period. The 26 October–1 November feedback batch has not been supplied. Reporting periods are not verified response dates, and the first entry still has no scans.",
+  "publishedAt": "2026-12-23T08:56:56.873Z",
+  "executiveSummary": "The 466 distinct scanned forms contain 219 positive, 224 mixed, 21 negative and 1 neutral assessments; one earlier cropped form remains unclear. The latest supplied batch, 14–20 December, adds 21 forms: 6 positive, 13 mixed and 2 negative; no repeated or blank forms were found. No new pest or safety reports appear in this batch. The most serious new report is of a very dirty and dark restaurant, with room service food left outside a room until night, early-morning staff noise and no internet. Other new reports cover slow service, staff attitude and training, unavailable menu items, small portions, food served cold, Wi-Fi and a bathroom splash problem. Guests also praise helpful staff, the food and the relaxing setting. Service speed (53 forms), food variety (35), the access road (28) and Wi-Fi (16) remain leading recurring concerns. Eight earlier forms report pests and two earlier forms raise room-lock security issues; those checks remain priorities. Figures come from scans only. All 12 new pages were reviewed; 2 unclear answers on 2 forms are excluded. The 26 October–1 November feedback batch has not been supplied. Reporting periods are not verified response dates, and the first entry still has no scans.",
   "periods": [
     {
       "id": "period-001",
@@ -255,6 +255,18 @@
       "observedForms": 36,
       "duplicateForms": 0,
       "note": "Thirty-six forms on eighteen pages, two per page, with no blank pages and no repeated forms. Period follows the supplied email subject, body and attachment filenames (7–13 December). Handwritten dates are visible on only five forms: one is dated 6 December, a day before the period, and does not repeat any form already counted; two are dated 7 December and two 13 December. The rest are undated. Two forms in different handwriting carry almost identical comments and were counted separately. 11 ambiguous answers on 8 forms are excluded. Individual response dates are not verified. Spreadsheet figures and the guest letters and review comments in the email were not imported."
+    },
+    {
+      "id": "period-022",
+      "label": "14–20 Dec 2026",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "status": "scanned",
+      "scannedPages": 12,
+      "blankPages": 0,
+      "observedForms": 21,
+      "duplicateForms": 0,
+      "note": "Twenty-one forms on twelve pages: two per page on ten pages, one form on page 11 and its comment continuation on page 12. No blank forms and no repeated forms. Period follows the attachment filenames (14–20 December). Handwritten dates are visible on only two forms, 17 and 20 December; the rest are undated. Some forms appear to come from one party; each has different personal details and was counted separately. 2 ambiguous answers on 2 forms are excluded. Individual response dates are not verified. Spreadsheet text and management remarks were not imported."
     }
   ],
   "records": [
@@ -14586,6 +14598,691 @@
       ],
       "praises": [],
       "summary": "No written comment. Food flavour, choice and freshness and service speed are marked needs improvement; food presentation and recreation are average; most other items are good or excellent; menu explanation is blank."
+    },
+    {
+      "id": "response-446",
+      "periodId": "period-022",
+      "scores": [
+        null,
+        null,
+        null,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Food portions"
+      ],
+      "praises": [
+        "Service"
+      ],
+      "summary": "A walk-in guest praises service from several named staff and says they will return, but asks for larger food portions. Portion size is marked needs improvement and service speed average; most other items are excellent and accommodation is blank."
+    },
+    {
+      "id": "response-447",
+      "periodId": "period-022",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        2,
+        2,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Food availability"
+      ],
+      "praises": [],
+      "summary": "Says fried octopus was requested but unavailable, so the guest had to order something else. Marked items are mostly good or excellent; recreation is average."
+    },
+    {
+      "id": "response-448",
+      "periodId": "period-022",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Positive",
+      "concerns": [],
+      "praises": [],
+      "summary": "No written comment. All items are excellent apart from good recreation quality and service speed."
+    },
+    {
+      "id": "response-449",
+      "periodId": "period-022",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Positive",
+      "concerns": [],
+      "praises": [],
+      "summary": "No written comment. All items are excellent apart from good food choice and service speed."
+    },
+    {
+      "id": "response-450",
+      "periodId": "period-022",
+      "scores": [
+        3,
+        4,
+        4,
+        3,
+        4,
+        null,
+        null,
+        null,
+        3,
+        4,
+        4,
+        4,
+        null,
+        null,
+        null,
+        4,
+        3,
+        3
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "General improvement"
+      ],
+      "praises": [
+        "Service"
+      ],
+      "summary": "Says the condition and service are excellent but there is room for improvement. Marked items are good or excellent; some food and service items are blank."
+    },
+    {
+      "id": "response-451",
+      "periodId": "period-022",
+      "scores": [
+        3,
+        2,
+        3,
+        4,
+        4,
+        4,
+        3,
+        3,
+        null,
+        null,
+        3,
+        4,
+        4,
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Positive",
+      "concerns": [],
+      "praises": [],
+      "summary": "No written comment. Overall room condition and service speed are average; other marked items are good or excellent and recreation is blank."
+    },
+    {
+      "id": "response-452",
+      "periodId": "period-022",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        null,
+        null,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Service speed"
+      ],
+      "praises": [
+        "Overall experience"
+      ],
+      "summary": "Calls it a nice and relaxing experience but says weekday services need to be faster. All marked items are excellent and recreation is blank."
+    },
+    {
+      "id": "response-453",
+      "periodId": "period-022",
+      "scores": [
+        4,
+        4,
+        null,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [
+        2
+      ],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Recreation"
+      ],
+      "praises": [
+        "Service",
+        "Ambience"
+      ],
+      "summary": "Praises the staff reception and the refreshing environment and asks the resort to work on jet skiing and other water activities. Variety of activities is average; the amenities mark is only a dot and is excluded."
+    },
+    {
+      "id": "response-454",
+      "periodId": "period-022",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Positive",
+      "concerns": [],
+      "praises": [
+        "Overall experience"
+      ],
+      "summary": "Says everything was excellent. All items are excellent apart from good variety of activities."
+    },
+    {
+      "id": "response-455",
+      "periodId": "period-022",
+      "scores": [
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        2,
+        2,
+        null,
+        null,
+        3,
+        3,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Food temperature",
+        "Service speed",
+        "Menu explanation",
+        "Service"
+      ],
+      "praises": [],
+      "summary": "Asks for more customer service training and says they do not finish their food because it is always served cold. Menu explanation and service speed are marked needs improvement, food choice and freshness average; recreation is blank."
+    },
+    {
+      "id": "response-456",
+      "periodId": "period-022",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        3,
+        null,
+        null,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Food availability"
+      ],
+      "praises": [],
+      "summary": "Asks that items presented on the menu be available on request. Food choice is average; other marked items are good or excellent and recreation is blank."
+    },
+    {
+      "id": "response-457",
+      "periodId": "period-022",
+      "scores": [
+        4,
+        null,
+        null,
+        1,
+        2,
+        2,
+        2,
+        3,
+        null,
+        null,
+        4,
+        4,
+        4,
+        4,
+        4,
+        null,
+        null,
+        null
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Food portions",
+        "Value"
+      ],
+      "praises": [],
+      "summary": "Says the pork kebab portion has been reduced and does not merit the price. Portion size is marked needs improvement and flavour, presentation and choice average; service items are excellent and most other items are blank."
+    },
+    {
+      "id": "response-458",
+      "periodId": "period-022",
+      "scores": [
+        null,
+        null,
+        null,
+        4,
+        3,
+        4,
+        4,
+        4,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Service speed"
+      ],
+      "praises": [
+        "Food",
+        "Staff friendliness"
+      ],
+      "summary": "Says the food was amazing and a named staff member very helpful, but service was slow. The service speed box is nevertheless marked excellent; recreation is average."
+    },
+    {
+      "id": "response-459",
+      "periodId": "period-022",
+      "scores": [
+        3,
+        3,
+        2,
+        4,
+        4,
+        3,
+        2,
+        3,
+        null,
+        null,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Positive",
+      "concerns": [],
+      "praises": [
+        "Ambience"
+      ],
+      "summary": "Writes that it is a cool place. Amenities and food choice are average; other marked items are good or excellent and recreation is blank."
+    },
+    {
+      "id": "response-460",
+      "periodId": "period-022",
+      "scores": [
+        null,
+        null,
+        null,
+        4,
+        4,
+        3,
+        3,
+        4,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Service speed",
+        "General improvement"
+      ],
+      "praises": [
+        "Food",
+        "Staff friendliness"
+      ],
+      "summary": "Says the food was good and a named staff member very helpful, but service was slow and there is more room for improvement. Recreation, menu explanation and service speed are average."
+    },
+    {
+      "id": "response-461",
+      "periodId": "period-022",
+      "scores": [
+        null,
+        null,
+        null,
+        4,
+        4,
+        3,
+        4,
+        4,
+        2,
+        2,
+        4,
+        3,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Positive",
+      "concerns": [],
+      "praises": [],
+      "summary": "No written comment. Recreation, menu explanation and service speed are average; other marked items are good or excellent and accommodation is blank."
+    },
+    {
+      "id": "response-462",
+      "periodId": "period-022",
+      "scores": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        2,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Food variety",
+        "Service speed"
+      ],
+      "praises": [
+        "Service"
+      ],
+      "summary": "Asks for local dishes and faster food preparation, and welcomes the head chef visiting the table for comments on the food. Food choice and service speed are average; other items are good or excellent."
+    },
+    {
+      "id": "response-463",
+      "periodId": "period-022",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        3,
+        null,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      "uncertainItems": [
+        3
+      ],
+      "sentiment": "Negative",
+      "concerns": [
+        "Service",
+        "Staff friendliness",
+        "Staff professionalism",
+        "Menu explanation",
+        "Service speed"
+      ],
+      "praises": [],
+      "summary": "Says staff need more on-the-job training, did not treat the party well and that the treatment was biased. Friendliness, professionalism, menu explanation and service speed are marked needs improvement. Portion size has two conflicting ticks and is excluded."
+    },
+    {
+      "id": "response-464",
+      "periodId": "period-022",
+      "scores": [
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        3,
+        4,
+        3,
+        4
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Service speed",
+        "Food temperature"
+      ],
+      "praises": [],
+      "summary": "Asks for food to be served earlier and a little hot, and says thank you. Service speed is average; other items are good or excellent."
+    },
+    {
+      "id": "response-465",
+      "periodId": "period-022",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        null,
+        null,
+        3,
+        3,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "uncertainItems": [],
+      "sentiment": "Mixed",
+      "concerns": [
+        "Wi-Fi",
+        "Room maintenance"
+      ],
+      "praises": [],
+      "summary": "Reports no Wi-Fi internet and poor mobile network at the location, and asks for a bathroom review because water splashes onto the wooden bathroom door. Food presentation and choice are average; recreation is blank."
+    },
+    {
+      "id": "response-466",
+      "periodId": "period-022",
+      "scores": [
+        1,
+        4,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        null,
+        null,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        1,
+        3
+      ],
+      "uncertainItems": [],
+      "sentiment": "Negative",
+      "concerns": [
+        "Venue cleanliness",
+        "Room cleanliness",
+        "Ambience",
+        "Service attentiveness",
+        "Communication",
+        "Staff professionalism",
+        "Noise",
+        "Wi-Fi"
+      ],
+      "praises": [
+        "Service"
+      ],
+      "summary": "Reports a very dirty and dark restaurant, room service food left outside the room until night, although the receptionist attended quickly once prompted, unclear information about the spa pedicure, a technician who refused to work, workers talking loudly outside the windows while guests slept, and internet that did not work throughout the stay. Room and venue cleanliness are marked needs improvement."
     }
   ],
   "insights": [
@@ -14621,7 +15318,7 @@
       "type": "opportunity",
       "priority": "routine",
       "title": "Broaden food choice and keep options available",
-      "detail": "Food variety is flagged on 34 forms; availability on 6. The 2–8 November batch adds a comment that breakfast lacks variety. Earlier reports include limited menu choice, alternative tea products, buffet and drink choices, later menu availability and breakfast supplies. Counts overlap. The 23–29 November batch adds a request for more food choices and clearer menu explanation for guests with allergies. The 30 November–6 December batch adds a request for more specific menu descriptions and two lowest food-choice ratings. The 7–13 December batch adds a comment that food choices are limited and three more lowest food-choice ratings.",
+      "detail": "Food variety is flagged on 35 forms; availability on 8. The 2–8 November batch adds a comment that breakfast lacks variety. Earlier reports include limited menu choice, alternative tea products, buffet and drink choices, later menu availability and breakfast supplies. Counts overlap. The 23–29 November batch adds a request for more food choices and clearer menu explanation for guests with allergies. The 30 November–6 December batch adds a request for more specific menu descriptions and two lowest food-choice ratings. The 7–13 December batch adds a comment that food choices are limited and three more lowest food-choice ratings. The 14–20 December batch adds two reports of menu items being unavailable and a request for local dishes.",
       "recommendation": "Review buffet rotation and stock planning; communicate unavailable dishes before orders, and assess a limited late-evening menu.",
       "responseIds": [
         "response-015",
@@ -14662,14 +15359,17 @@
         "response-441",
         "response-443",
         "response-445",
-        "response-411"
+        "response-411",
+        "response-447",
+        "response-456",
+        "response-462"
       ]
     },
     {
       "type": "opportunity",
       "priority": "routine",
       "title": "Improve speed and keep guests informed",
-      "detail": "Service speed is flagged on 46 forms. The 2–8 November batch adds a written report of delays alongside breakfast comments. The 19–25 October batch included four forms describing long food or order waits, including meals for one party arriving more than an hour apart. Favourable and adverse evidence are retained. The 16–22 November batch adds two written reports of food delays and two lowest service-speed ratings, one on a form that also reports a delay. The 23–29 November batch adds one lowest service-speed rating without a written comment. The 30 November–6 December batch adds two written reports of food delays, one with a lowest service-speed rating. The 7–13 December batch adds written reports of slow order-taking, a delayed meal, delayed yam chips on two forms and a request to improve service time response, plus lowest service-speed ratings on seven forms.",
+      "detail": "Service speed is flagged on 53 forms. The 2–8 November batch adds a written report of delays alongside breakfast comments. The 19–25 October batch included four forms describing long food or order waits, including meals for one party arriving more than an hour apart. Favourable and adverse evidence are retained. The 16–22 November batch adds two written reports of food delays and two lowest service-speed ratings, one on a form that also reports a delay. The 23–29 November batch adds one lowest service-speed rating without a written comment. The 30 November–6 December batch adds two written reports of food delays, one with a lowest service-speed rating. The 7–13 December batch adds written reports of slow order-taking, a delayed meal, delayed yam chips on two forms and a request to improve service time response, plus lowest service-speed ratings on seven forms. The 14–20 December batch adds written reports of slow service or food preparation and lowest service-speed ratings on two forms.",
       "recommendation": "Track order-to-service time, agree who notifies guests when orders are ready, and review breakfast readiness and table clearing.",
       "responseIds": [
         "response-004",
@@ -14717,14 +15417,21 @@
         "response-436",
         "response-437",
         "response-443",
-        "response-445"
+        "response-445",
+        "response-452",
+        "response-455",
+        "response-458",
+        "response-460",
+        "response-462",
+        "response-463",
+        "response-464"
       ]
     },
     {
       "type": "opportunity",
       "priority": "routine",
       "title": "Repair missing or nonworking room essentials",
-      "detail": "Amenities are flagged on 30 forms and room maintenance on 32, with overlap. The 2–8 November batch adds a report of bathroom water flowing into a room, a room without a fridge or telephone and with a weak air conditioner, and one lowest amenities rating. Earlier reports include requests for fridges and bins, a broken shower head, a leaking toilet, missing bathroom supplies, a poorly functioning television and hot-water, drainage and air-conditioner problems. The 9–15 November batch adds a report of a nonworking room phone and a tap not running. The 16–22 November batch adds a report of air conditioners not cooling in two rooms with internet and TV not working, and requests for extra toiletries, a room brush and a satellite sports channel package. The 23–29 November batch adds a report of a leaking air conditioner that left water across a room and was not fixed before check-out, a handheld shower needing repair, poor washroom drainage, a partly broken toilet seat and a room that lacked certain items. The 30 November–6 December batch adds a request to keep a room intercom working. The 7–13 December batch adds a suggestion that every room have a fridge.",
+      "detail": "Amenities are flagged on 30 forms and room maintenance on 33, with overlap. The 2–8 November batch adds a report of bathroom water flowing into a room, a room without a fridge or telephone and with a weak air conditioner, and one lowest amenities rating. Earlier reports include requests for fridges and bins, a broken shower head, a leaking toilet, missing bathroom supplies, a poorly functioning television and hot-water, drainage and air-conditioner problems. The 9–15 November batch adds a report of a nonworking room phone and a tap not running. The 16–22 November batch adds a report of air conditioners not cooling in two rooms with internet and TV not working, and requests for extra toiletries, a room brush and a satellite sports channel package. The 23–29 November batch adds a report of a leaking air conditioner that left water across a room and was not fixed before check-out, a handheld shower needing repair, poor washroom drainage, a partly broken toilet seat and a room that lacked certain items. The 30 November–6 December batch adds a request to keep a room intercom working. The 7–13 December batch adds a suggestion that every room have a fridge. The 14–20 December batch adds a report of water splashing onto a wooden bathroom door.",
       "recommendation": "Use a room-readiness checklist for amenities, fridges, telephones, bins, bathroom supplies and drainage, television, hot water, air conditioning, shower fittings and bed set-up for the booked party. Track reported faults through resolution.",
       "responseIds": [
         "response-027",
@@ -14780,7 +15487,8 @@
         "response-381",
         "response-385",
         "response-392",
-        "response-433"
+        "response-433",
+        "response-465"
       ]
     },
     {
@@ -14833,7 +15541,7 @@
       "type": "opportunity",
       "priority": "routine",
       "title": "Review food quality and portions",
-      "detail": "Food temperature is flagged on 5 forms, freshness on 21, portions on 20 and flavour on 21. The 2–8 November batch adds a report that food was too salty. Earlier reports cover freshness, hard beef, insufficiently crisp yam, poor fresh-juice quality, small portions and several lowest food ratings without a written complaint. These are guest reports and selected ratings, not confirmed food-safety findings; counts overlap. The 9–15 November batch adds a request to keep tilapia fresh and a concern about wrapping banku in polythene (a guest's view, not a verified finding). The 16–22 November batch adds a report of a very poor breakfast with spoilt watermelon and one lowest portion-size rating. The 23–29 November batch adds lowest ratings for portion size, presentation and freshness on one form and for presentation on another, without written food complaints. The 30 November–6 December batch adds a report of spoilt crab, a report of watery soup with half the food left uneaten, and comments on meals lacking spice, a fatty soup, an over-sweet cocktail and a small jumbo-prawn serving. The 7–13 December batch adds comments that food was not spiced as requested and that the food can be greatly improved, and lowest flavour or freshness ratings on several forms.",
+      "detail": "Food temperature is flagged on 7 forms, freshness on 21, portions on 22 and flavour on 21. The 2–8 November batch adds a report that food was too salty. Earlier reports cover freshness, hard beef, insufficiently crisp yam, poor fresh-juice quality, small portions and several lowest food ratings without a written complaint. These are guest reports and selected ratings, not confirmed food-safety findings; counts overlap. The 9–15 November batch adds a request to keep tilapia fresh and a concern about wrapping banku in polythene (a guest's view, not a verified finding). The 16–22 November batch adds a report of a very poor breakfast with spoilt watermelon and one lowest portion-size rating. The 23–29 November batch adds lowest ratings for portion size, presentation and freshness on one form and for presentation on another, without written food complaints. The 30 November–6 December batch adds a report of spoilt crab, a report of watery soup with half the food left uneaten, and comments on meals lacking spice, a fatty soup, an over-sweet cocktail and a small jumbo-prawn serving. The 7–13 December batch adds comments that food was not spiced as requested and that the food can be greatly improved, and lowest flavour or freshness ratings on several forms. The 14–20 December batch adds two comments on small or reduced portions and two asking for hotter food, one saying it is always served cold.",
       "recommendation": "Review food holding and service routines, investigate freshness reports and standardize portions against what guests are offered.",
       "responseIds": [
         "response-015",
@@ -14887,14 +15595,18 @@
         "response-437",
         "response-443",
         "response-445",
-        "response-411"
+        "response-411",
+        "response-446",
+        "response-457",
+        "response-455",
+        "response-464"
       ]
     },
     {
       "type": "strength",
       "priority": "routine",
       "title": "Preserve the hospitality guests value",
-      "detail": "Explicit praise includes service on 63 forms, staff friendliness on 17 and professionalism on 8. Categories overlap; positive ticks alone do not count as written praise.",
+      "detail": "Explicit praise includes service on 68 forms, staff friendliness on 19 and professionalism on 8. Categories overlap; positive ticks alone do not count as written praise.",
       "recommendation": "Recognize the behaviours guests praise and use them in coaching, alongside the specific service concerns.",
       "responseIds": [
         "response-003",
@@ -14971,14 +15683,21 @@
         "response-434",
         "response-440",
         "response-417",
-        "response-415"
+        "response-415",
+        "response-446",
+        "response-450",
+        "response-453",
+        "response-458",
+        "response-460",
+        "response-462",
+        "response-466"
       ]
     },
     {
       "type": "strength",
       "priority": "routine",
       "title": "Keep the setting and enjoyable stays central",
-      "detail": "Explicit comments praise the overall experience on 115 forms and ambience on 23. Some of the same forms also request improvements.",
+      "detail": "Explicit comments praise the overall experience on 117 forms and ambience on 25. Some of the same forms also request improvements.",
       "recommendation": "Preserve the welcoming setting while addressing the concrete concerns listed in mixed feedback.",
       "responseIds": [
         "response-006",
@@ -15106,7 +15825,11 @@
         "response-426",
         "response-430",
         "response-432",
-        "response-442"
+        "response-442",
+        "response-452",
+        "response-453",
+        "response-454",
+        "response-459"
       ]
     },
     {
@@ -15407,7 +16130,7 @@
       "type": "opportunity",
       "priority": "routine",
       "title": "Check Wi-Fi coverage and QR menu access",
-      "detail": "Wi-Fi is flagged on 14 forms. The 7–13 December batch adds four reports: one guest could not connect to scan the menu and had to leave the room, one says the Wi-Fi is not working and is frustrating, one asks the resort to work on its internet and one says the Wi-Fi did not work. These are guest reports.",
+      "detail": "Wi-Fi is flagged on 16 forms. The 7–13 December batch adds four reports: one guest could not connect to scan the menu and had to leave the room, one says the Wi-Fi is not working and is frustrating, one asks the resort to work on its internet and one says the Wi-Fi did not work. These are guest reports. The 14–20 December batch adds two reports: no Wi-Fi with poor mobile network, and internet not working throughout a stay.",
       "recommendation": "Test Wi-Fi in rooms and dining areas, and offer printed or staff-explained menus where the QR code cannot load.",
       "responseIds": [
         "response-088",
@@ -15423,7 +16146,19 @@
         "response-411",
         "response-430",
         "response-431",
-        "response-439"
+        "response-439",
+        "response-465",
+        "response-466"
+      ]
+    },
+    {
+      "type": "opportunity",
+      "priority": "high",
+      "title": "Check restaurant cleanliness and lighting",
+      "detail": "The 14–20 December batch: One form reports that the restaurant was very dirty and dark and marks both room and venue cleanliness needs improvement. This is a single guest report.",
+      "recommendation": "Inspect restaurant cleaning and lighting during service and check the reporting guest’s room cleaning record.",
+      "responseIds": [
+        "response-466"
       ]
     }
   ],
@@ -17086,6 +17821,104 @@
         "response-430",
         "response-442",
         "response-429"
+      ]
+    },
+    {
+      "periodId": "period-022",
+      "type": "opportunity",
+      "priority": "high",
+      "title": "Check restaurant cleanliness and lighting",
+      "detail": "One form reports that the restaurant was very dirty and dark and marks both room and venue cleanliness needs improvement. This is a single guest report.",
+      "recommendation": "Inspect restaurant cleaning and lighting during service and check the reporting guest’s room cleaning record.",
+      "responseIds": [
+        "response-466"
+      ]
+    },
+    {
+      "periodId": "period-022",
+      "type": "opportunity",
+      "priority": "routine",
+      "title": "Follow up room service, noise and spa information",
+      "detail": "The same guest reports room service food left outside the room until night, a technician who refused to work, workers talking loudly outside the windows while guests slept and unclear information about the spa pedicure.",
+      "recommendation": "Set a collection check for room service trays, remind staff and contractors about morning noise, review the technician report and describe spa treatments clearly.",
+      "responseIds": [
+        "response-466"
+      ]
+    },
+    {
+      "periodId": "period-022",
+      "type": "opportunity",
+      "priority": "routine",
+      "title": "Improve service attitude and speed",
+      "detail": "Guests report slow service or food preparation. One asks for more customer service training and another says staff did not treat the party well and that the treatment was biased.",
+      "recommendation": "Follow up the biased-treatment report, coach table service and review order and kitchen times at busy and weekday periods.",
+      "responseIds": [
+        "response-452",
+        "response-455",
+        "response-458",
+        "response-460",
+        "response-462",
+        "response-463",
+        "response-464"
+      ]
+    },
+    {
+      "periodId": "period-022",
+      "type": "opportunity",
+      "priority": "routine",
+      "title": "Keep menu items available and review portions",
+      "detail": "Two guests report or ask about unavailable menu items, one asks for local dishes, two ask about small or reduced portions and two about food not being served hot.",
+      "recommendation": "Tell guests early what is unavailable, check portions against price and check serving temperature.",
+      "responseIds": [
+        "response-447",
+        "response-456",
+        "response-462",
+        "response-446",
+        "response-457",
+        "response-455",
+        "response-464"
+      ]
+    },
+    {
+      "periodId": "period-022",
+      "type": "opportunity",
+      "priority": "routine",
+      "title": "Restore internet access and check the bathroom",
+      "detail": "Two forms report that Wi-Fi or internet did not work, one also noting poor mobile network. One asks for a bathroom review because water splashes onto the wooden door.",
+      "recommendation": "Test Wi-Fi coverage, and check the shower screen or splash protection and the door for water damage.",
+      "responseIds": [
+        "response-465",
+        "response-466"
+      ]
+    },
+    {
+      "periodId": "period-022",
+      "type": "opportunity",
+      "priority": "routine",
+      "title": "Check water activities",
+      "detail": "One guest asks the resort to work on jet skiing and all forms of water activities.",
+      "recommendation": "Confirm which water activities are working and tell guests what is available.",
+      "responseIds": [
+        "response-453"
+      ]
+    },
+    {
+      "periodId": "period-022",
+      "type": "strength",
+      "priority": "routine",
+      "title": "Guests praise staff help, food and setting",
+      "detail": "Guests praise helpful and named staff, good or amazing food, a head chef table visit and a relaxing, refreshing setting.",
+      "recommendation": "Share the praise with the team and the named staff.",
+      "responseIds": [
+        "response-446",
+        "response-450",
+        "response-452",
+        "response-453",
+        "response-454",
+        "response-458",
+        "response-459",
+        "response-460",
+        "response-462"
       ]
     }
   ]
